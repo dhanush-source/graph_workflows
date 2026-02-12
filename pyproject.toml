@@ -1,0 +1,13 @@
+[project]
+name = "ag2"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain",
+    "langchain-google-vertexai",
+    "langchain-mcp-adapters",
+    "langgraph",
+    "langgraph-checkpoint-postgres",
+    "copilotkit",
+    "psycopg[binary]",
+]

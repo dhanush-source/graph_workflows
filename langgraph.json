@@ -1,0 +1,7 @@
+{
+  "python_version": "3.11",
+  "dependencies": ["."],
+  "graphs": {
+    "recommendation_agent": "./src/graph.py:graph"
+  }
+}
